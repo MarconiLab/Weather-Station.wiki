@@ -1,2 +1,2 @@
 Welcome to the Weather-Station wiki!
-![WS](https://goo.gl/photos/F3s68JYyfueYK7eR8)
+![WS](https://goo.gl/photos/Zd63ZUEw5D45HDfG9)
